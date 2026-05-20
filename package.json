@@ -1,0 +1,12 @@
+{
+  "name": "mcp-demo-main",
+  "private": true,
+  "description": "Scripts Node pour tester le serveur MCP (inspecteur officiel).",
+  "scripts": {
+    "mcp:inspect": "npx @modelcontextprotocol/inspector",
+    "mcp:inspect:client": "npx @modelcontextprotocol/inspector --cli"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.21.2"
+  }
+}
